@@ -1,0 +1,22 @@
+Reading current API state...
+Logged in as netops
+
+PLAN: 12 changes
+  RENAME VLAN 10: staff
+  RENAME VLAN 20: application-servers
+  CREATE VLAN 30: guests
+  CREATE VLAN 40: management
+  CREATE VLAN 50: development
+  CREATE VLAN 60: iot-devices
+  DELETE VLAN 99
+  CREATE ACL guests-no-ssh
+  CREATE ACL staff-to-app-https
+  CREATE ACL management-monitor-iot
+  CREATE ACL iot-isolate-management
+  CREATE ACL developers-to-app-ssh
+DRY RUN: no configuration writes sent
+=== AUDIT AFTER DRY RUN ===
+{
+    "writes": 0,
+    "items": []
+}

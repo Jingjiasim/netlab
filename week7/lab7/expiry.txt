@@ -1,0 +1,20 @@
+logged in as netops
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+401: token expired, logging in again
+logged in as netops
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+429: rate limited, waiting 1.0s
+401: token expired, logging in again
+logged in as netops
+219 devices read (the API says 219), in 37 requests; saved devices.json
+  johor: 54
+  kl-hq: 55
+  penang: 55
+  pj-dc: 55

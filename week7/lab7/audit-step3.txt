@@ -1,0 +1,61 @@
+{
+  "writes": 7,
+  "items": [
+    {
+      "seq": 1,
+      "time": "09:29:28",
+      "method": "PUT",
+      "path": "/api/v1/vlans/30",
+      "status": 201,
+      "change": "created VLAN 30 guests"
+    },
+    {
+      "seq": 2,
+      "time": "09:42:24",
+      "method": "DELETE",
+      "path": "/api/v1/vlans/99",
+      "status": 204,
+      "change": "deleted VLAN 99"
+    },
+    {
+      "seq": 3,
+      "time": "09:42:31",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 1: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 4,
+      "time": "09:42:32",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 2: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 5,
+      "time": "09:42:34",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 3: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 6,
+      "time": "09:42:35",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 4: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 7,
+      "time": "09:42:38",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 5: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    }
+  ]
+}

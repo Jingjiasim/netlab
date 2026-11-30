@@ -1,0 +1,77 @@
+{
+  "writes": 9,
+  "items": [
+    {
+      "seq": 8,
+      "time": "09:43:39",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 6: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 9,
+      "time": "09:43:40",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 7: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 10,
+      "time": "09:43:45",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 8: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 11,
+      "time": "09:43:46",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 9: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 12,
+      "time": "09:43:48",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 10: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 13,
+      "time": "09:43:49",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 11: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 14,
+      "time": "09:43:50",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 12: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 15,
+      "time": "09:43:51",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 13: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 16,
+      "time": "09:43:55",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 14: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    }
+  ]
+}

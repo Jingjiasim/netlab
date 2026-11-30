@@ -1,0 +1,37 @@
+{
+  "writes": 4,
+  "items": [
+    {
+      "seq": 17,
+      "time": "09:45:12",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 15: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 18,
+      "time": "09:45:14",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 16: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 19,
+      "time": "09:45:15",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 17: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    },
+    {
+      "seq": 20,
+      "time": "09:45:18",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 18: deny 10.19.30.0/24 \u2192 10.19.20.0/24 tcp/22"
+    }
+  ]
+}

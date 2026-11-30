@@ -1,0 +1,53 @@
+Reading current API state...
+Logged in as netops
+
+PLAN: 12 changes
+  RENAME VLAN 10: staff
+  RENAME VLAN 20: application-servers
+  CREATE VLAN 30: guests
+  CREATE VLAN 40: management
+  CREATE VLAN 50: development
+  CREATE VLAN 60: iot-devices
+  DELETE VLAN 99
+  CREATE ACL guests-no-ssh
+  CREATE ACL staff-to-app-https
+  CREATE ACL management-monitor-iot
+  CREATE ACL iot-isolate-management
+  CREATE ACL developers-to-app-ssh
+Applying: RENAME VLAN 10: staff
+429: waiting 1.0s
+  HTTP 200
+Applying: RENAME VLAN 20: application-servers
+  HTTP 200
+Applying: CREATE VLAN 30: guests
+429: waiting 1.0s
+  HTTP 201
+Applying: CREATE VLAN 40: management
+  HTTP 201
+Applying: CREATE VLAN 50: development
+429: waiting 1.0s
+401: token expired, logging in again
+Logged in as netops
+  HTTP 201
+Applying: CREATE VLAN 60: iot-devices
+  HTTP 201
+Applying: DELETE VLAN 99
+429: waiting 1.0s
+  HTTP 204
+Applying: CREATE ACL guests-no-ssh
+  HTTP 201
+Applying: CREATE ACL staff-to-app-https
+429: waiting 1.0s
+  HTTP 201
+Applying: CREATE ACL management-monitor-iot
+  HTTP 201
+Applying: CREATE ACL iot-isolate-management
+429: waiting 1.0s
+401: token expired, logging in again
+Logged in as netops
+  HTTP 201
+Applying: CREATE ACL developers-to-app-ssh
+  HTTP 201
+429: waiting 1.0s
+VERIFIED: API matches intent
+Total HTTP requests: 28

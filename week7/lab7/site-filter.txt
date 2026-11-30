@@ -1,0 +1,362 @@
+HTTP/1.1 200 OK
+Server: labapi/1.0 Python/3.12.16
+Date: Mon, 30 Nov 2026 09:56:33 GMT
+Content-Type: application/json
+Content-Length: 8034
+X-Total-Count: 55
+
+{
+  "items": [
+    {
+      "name": "sw-penang-001",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.1",
+      "os_version": "17.12.2"
+    },
+    {
+      "name": "sw-penang-002",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.2",
+      "os_version": "17.12.5"
+    },
+    {
+      "name": "sw-penang-003",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.3",
+      "os_version": "17.3.1"
+    },
+    {
+      "name": "sw-penang-004",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.4",
+      "os_version": "17.6.4"
+    },
+    {
+      "name": "sw-penang-005",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.5",
+      "os_version": "17.12.1"
+    },
+    {
+      "name": "sw-penang-006",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.6",
+      "os_version": "17.3.4"
+    },
+    {
+      "name": "sw-penang-007",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.7",
+      "os_version": "17.5.4"
+    },
+    {
+      "name": "sw-penang-008",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.8",
+      "os_version": "17.4.4"
+    },
+    {
+      "name": "sw-penang-009",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.9",
+      "os_version": "17.7.4"
+    },
+    {
+      "name": "sw-penang-010",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.10",
+      "os_version": "17.3.5"
+    },
+    {
+      "name": "sw-penang-011",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.11",
+      "os_version": "17.4.2"
+    },
+    {
+      "name": "sw-penang-012",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.12",
+      "os_version": "17.11.5"
+    },
+    {
+      "name": "sw-penang-013",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.13",
+      "os_version": "17.7.4"
+    },
+    {
+      "name": "sw-penang-014",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.14",
+      "os_version": "17.9.5"
+    },
+    {
+      "name": "sw-penang-015",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.15",
+      "os_version": "17.7.3"
+    },
+    {
+      "name": "sw-penang-016",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.16",
+      "os_version": "17.12.5"
+    },
+    {
+      "name": "sw-penang-017",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.17",
+      "os_version": "17.7.2"
+    },
+    {
+      "name": "sw-penang-018",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.18",
+      "os_version": "17.11.4"
+    },
+    {
+      "name": "sw-penang-019",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.19",
+      "os_version": "17.11.4"
+    },
+    {
+      "name": "sw-penang-020",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.20",
+      "os_version": "17.11.3"
+    },
+    {
+      "name": "sw-penang-021",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.21",
+      "os_version": "17.11.2"
+    },
+    {
+      "name": "sw-penang-022",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.22",
+      "os_version": "17.4.3"
+    },
+    {
+      "name": "sw-penang-023",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.23",
+      "os_version": "17.10.2"
+    },
+    {
+      "name": "sw-penang-024",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.24",
+      "os_version": "17.7.5"
+    },
+    {
+      "name": "sw-penang-025",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.25",
+      "os_version": "17.4.1"
+    },
+    {
+      "name": "sw-penang-026",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.26",
+      "os_version": "17.8.3"
+    },
+    {
+      "name": "sw-penang-027",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.27",
+      "os_version": "17.8.3"
+    },
+    {
+      "name": "sw-penang-028",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.28",
+      "os_version": "17.8.1"
+    },
+    {
+      "name": "sw-penang-029",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.29",
+      "os_version": "17.5.4"
+    },
+    {
+      "name": "sw-penang-030",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.30",
+      "os_version": "17.6.5"
+    },
+    {
+      "name": "sw-penang-031",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.31",
+      "os_version": "17.12.2"
+    },
+    {
+      "name": "sw-penang-032",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.32",
+      "os_version": "17.11.1"
+    },
+    {
+      "name": "sw-penang-033",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.33",
+      "os_version": "17.11.5"
+    },
+    {
+      "name": "sw-penang-034",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.34",
+      "os_version": "17.5.4"
+    },
+    {
+      "name": "sw-penang-035",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.35",
+      "os_version": "17.10.4"
+    },
+    {
+      "name": "sw-penang-036",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.36",
+      "os_version": "17.9.1"
+    },
+    {
+      "name": "sw-penang-037",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.37",
+      "os_version": "17.7.1"
+    },
+    {
+      "name": "sw-penang-038",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.38",
+      "os_version": "17.4.1"
+    },
+    {
+      "name": "sw-penang-039",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.39",
+      "os_version": "17.10.3"
+    },
+    {
+      "name": "sw-penang-040",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.40",
+      "os_version": "17.4.3"
+    },
+    {
+      "name": "sw-penang-041",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.41",
+      "os_version": "17.10.3"
+    },
+    {
+      "name": "sw-penang-042",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.42",
+      "os_version": "17.8.3"
+    },
+    {
+      "name": "sw-penang-043",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.43",
+      "os_version": "17.10.1"
+    },
+    {
+      "name": "sw-penang-044",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.44",
+      "os_version": "17.12.5"
+    },
+    {
+      "name": "sw-penang-045",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.45",
+      "os_version": "17.8.4"
+    },
+    {
+      "name": "sw-penang-046",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.46",
+      "os_version": "17.10.4"
+    },
+    {
+      "name": "sw-penang-047",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.47",
+      "os_version": "17.4.2"
+    },
+    {
+      "name": "sw-penang-048",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.48",
+      "os_version": "17.5.4"
+    },
+    {
+      "name": "sw-penang-049",
+      "site": "penang",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.19.202.49",
+      "os_version": "17.11.1"
+    },
+    {
+      "name": "sw-penang-050",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.50",
+      "os_version": "17.9.2"
+    }
+  ],
+  "next": "http://api:8000/api/v1/devices?limit=50&cursor=c3ctcGVuYW5nLTA1MA&site=penang"
+}

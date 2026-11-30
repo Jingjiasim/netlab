@@ -1,0 +1,47 @@
+HTTP/1.1 200 OK
+Server: labapi/1.0 Python/3.12.16
+Date: Mon, 30 Nov 2026 09:57:01 GMT
+Content-Type: application/json
+Content-Length: 832
+X-Total-Count: 55
+
+{
+  "items": [
+    {
+      "name": "sw-penang-051",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.51",
+      "os_version": "17.10.4"
+    },
+    {
+      "name": "sw-penang-052",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.52",
+      "os_version": "17.3.4"
+    },
+    {
+      "name": "sw-penang-053",
+      "site": "penang",
+      "model": "ISR4331",
+      "mgmt_ip": "10.19.202.53",
+      "os_version": "17.10.5"
+    },
+    {
+      "name": "sw-penang-054",
+      "site": "penang",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.19.202.54",
+      "os_version": "17.10.3"
+    },
+    {
+      "name": "sw-penang-055",
+      "site": "penang",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.19.202.55",
+      "os_version": "17.5.1"
+    }
+  ],
+  "next": null
+}
