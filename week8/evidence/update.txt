@@ -1,0 +1,6 @@
+=== Revision 2: Optional ACL log field ===
+COMPATIBLE
+
+=== Breaking change: Mandatory ACL log field ===
+scratch/wic2005-intent.yang:108: error: the mandatory node log is illegally added
+Exit code: 1
